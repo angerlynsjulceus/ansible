@@ -1,0 +1,5 @@
+/.terraform
+/.terraform.lock.hcl
+/hosts
+/terraform.tfstate
+/terraform.tfstate.backup
